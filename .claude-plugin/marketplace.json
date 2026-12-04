@@ -1,0 +1,11 @@
+{
+  "name": "tales-of-history",
+  "owner": { "name": "amrelzeky-code" },
+  "plugins": [
+    {
+      "name": "tales-of-history-producer",
+      "source": "./",
+      "description": "Faceless history documentary producer: script, Kokoro voice kit, code-drawn video, captions, Shorts, thumbnail prompt."
+    }
+  ]
+}
