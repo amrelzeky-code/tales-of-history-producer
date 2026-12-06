@@ -1,6 +1,6 @@
 ---
 name: history-video-producer
-description: Produces a full faceless history documentary for YouTube from a video title and target length — researched script, Kokoro TTS voice kit, code-drawn motion-graphics video with music and sound effects, closed captions, 5 vertical Shorts, a thumbnail prompt and YouTube metadata. Use when the user says "make a video about X", "produce a documentary on X, N minutes", "create a Tales of History episode", or uploads a Kokoro audio zip for a video in progress.
+description: Produces a full faceless history documentary for YouTube from a video title and target length — researched script, Kokoro TTS voice kit, code-drawn motion-graphics video with music and sound effects, closed captions, 5 vertical Shorts, a ready thumbnail and YouTube metadata. Use when the user says "make a video about X", "produce a documentary on X, N minutes", "create a Tales of History episode", or uploads a Kokoro audio zip for a video in progress.
 ---
 
 # History Video Producer (Tales of History)
@@ -9,7 +9,7 @@ Input: **video title** (topic) and **target length in minutes**. Optional: Kokor
 
 The work runs in TWO PHASES, because Kokoro TTS runs on the user's own PC:
 - **Phase A**: research → script doc → script.json → Kokoro kit zip → STOP and wait for the audio zip.
-- **Phase B** (after the user uploads `<slug>_audio.zip`): storyboard spec → preview → render + score + captions + reels → thumbnail prompt + metadata → deliver.
+- **Phase B** (after the user uploads `<slug>_audio.zip`): storyboard spec → preview → render + score + captions + reels → thumbnail + metadata → deliver.
 
 Keep every file for one video in one folder named after the video: `PROJ="$WORK/videos/<Title>"`, where `WORK` is the working directory (`pwd`).
 
@@ -69,13 +69,15 @@ Unzip the audio zip into a new empty folder, then copy the wavs to `PROJ/audio/s
 ### B5. QA
 View the contact sheet; confirm duration ≈ audio total + intro/outro; check loudness ≈ −14 LUFS and true peak ≤ −1 dB (`ffmpeg -i X -af ebur128=peak=true -f null -`); spot-check captions and one reel.
 
-### B6. Thumbnail prompt + metadata
-- `PROJ/thumbnail/thumbnail_prompt.md`: one main image prompt (16:9 1280×720, high contrast, single focal subject, dramatic light, space for text), the overlay text (≤ 4 words, font, colour, placement), and 2 alternative concepts.
+### B6. Thumbnail + metadata
+- **Thumbnail (required).** Write `PROJ/thumbnail.json` with the script, e.g. `{"words": "NOT A|KING?", "badge": "2670 BC", "side": "auto"}`. Use 2–4 ALL-CAPS words that differ from the title and raise a question or surprise. `|` splits the lines and the last line is drawn in gold. `pipeline.sh` then runs `toolkit/thumbnail.py`, which writes `PROJ/thumbnail/thumbnail_A/B/C.jpg`, `thumbnail.jpg`, `preview_sheet.jpg` and `thumbnail.json` (real 1280×720 JPGs under 2 MB, made from the best frames of the rendered video, with letterbox removed, warm grade and brand text).
+- Look at `preview_sheet.jpg`: check that the words are readable at phone size, there is one clear subject not covered by text, and there are no labels drawn in the video. If none passes, rerun with `--times <sec,...>` or `--image build/hero.png`. Choose with `python3 "$TOOLKIT/thumbnail.py" "$PROJ" --pick B`.
+- Also write `PROJ/thumbnail/thumbnail_prompt.md` with 2 alternative concepts as image prompts (optional, for an image generator).
 - `PROJ/youtube/metadata.md`: 3 title options, description (hook paragraph, summary, chapters from `python3 "$TOOLKIT/chapters.py" "$PROJ"`, sources), 15–20 tags, hashtags, and a reels table (file, title, description, hashtags).
 
 ### B7. Deliver
 - If a folder on the user's computer is connected, write the whole `<Title>` folder there.
-- Otherwise send: the 1080p video if under 400 MiB (else 720p, or split into parts), the SRT, the 5 reels, thumbnail_prompt.md and metadata.md.
+- Otherwise send: the 1080p video if under 400 MiB (else 720p, or split into parts), the SRT, the 5 reels, thumbnail/thumbnail.jpg and metadata.md.
 - Final reply: what was made, where it is, one next step.
 
 ## Known limits

@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# never commit credentials or run state
+.secrets/
+client_secret*.json
+token*.json
+upload_log.jsonl
+channel_state.json

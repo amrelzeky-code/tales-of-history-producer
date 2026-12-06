@@ -44,10 +44,11 @@ for R in SP.REELS:
     ev = [f"Dialogue: 1,{ts(0)},{ts(dur)},Title,,0,0,0,,{{\\fad(400,0)}}{title}", f"Dialogue: 1,{ts(0)},{ts(dur)},Brand,,0,0,0,,{brand}"]
     ev += [f"Dialogue: 0,{ts(max(0, ca - a))},{ts(min(ce, b) - a)},Cap,,0,0,0,,{s}" for ca, ce, s in cues if ce > a and ca < b]
     assp = os.path.join(OUT, name + ".ass"); open(assp, "w", encoding="utf-8").write(HEADER + "\n".join(ev) + "\n")
+    assp_f = os.path.abspath(assp).replace(chr(92), "/").replace(":", chr(92) + ":")
     fo = max(0, dur - 0.6)
     vf = ("[0:v]split=2[bgi][fgi];[bgi]crop=1920:816:0:132,scale=-2:480,crop=270:480,gblur=sigma=12,scale=1080:1920,eq=brightness=-0.18:saturation=0.8[bg];"
           "[fgi]crop=1600:816:160:132,scale=1080:-2[fg];"
-          f"[bg][fg]overlay=0:(H-h)/2-40,ass={assp},fade=t=in:st=0:d=0.4,fade=t=out:st={fo:.2f}:d=0.6[v]")
+          f"[bg][fg]overlay=0:(H-h)/2-40,ass='{assp_f}',fade=t=in:st=0:d=0.4,fade=t=out:st={fo:.2f}:d=0.6[v]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-t", f"{dur:.3f}", "-i", SRC, "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
                     "-af", f"afade=t=in:st=0:d=0.3,afade=t=out:st={fo:.2f}:d=0.6", "-c:v", "libx264", "-preset", "faster", "-crf", "21",
                     "-pix_fmt", "yuv420p", "-r", "24", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", os.path.join(OUT, name + ".mp4")], check=True)

@@ -20,6 +20,7 @@ Everything runs offline with Python (numpy, OpenCV, scipy, Pillow) and ffmpeg. N
 | Preview shots | `python3 TK/preview.py PROJ out.jpg [first] [last]` (mid-frame of each shot) |
 | Full build | `nohup TK/pipeline.sh PROJ &` then watch `PROJ/build/status.log` until `ALL DONE` |
 | Captions only | `python3 TK/captions.py PROJ out.srt` |
+| Thumbnail | `python3 TK/thumbnail.py PROJ [--words "LINE 1\|GOLD WORD"] [--badge "2670 BC"] [--times 312,540] [--image build/hero.png]` → `PROJ/thumbnail/` (3 variants + preview_sheet.jpg). Then `--pick B --copy-to <package>/thumbnail.jpg`. Settings can live in `PROJ/thumbnail.json`. The pipeline runs it automatically at the end. |
 
 Render speed is about 0.8 s per frame per core; the pipeline uses 2 cores. A 10-minute film takes about 60–90 minutes. Never run `score.py` alongside the renders: it can run out of memory. The pipeline runs it after them.
 

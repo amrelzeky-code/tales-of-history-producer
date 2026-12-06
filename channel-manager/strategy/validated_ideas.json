@@ -1,0 +1,1331 @@
+{
+  "focus": "Tales of History: cinematic animated ancient-history documentaries (faceless, Kokoro narration)",
+  "audience": "English-speaking adults curious about ancient civilizations; history-doc binge watchers",
+  "research_inputs": [
+    "tales-of-history/collected.json (368 videos, 13 competitor channels, observed 2026-12-05)",
+    "tales-of-history/evidence.jsonl (search snapshot per topic)"
+  ],
+  "note": "search_top10_median_views is a visible-views snapshot, not search volume. Treat competition_read as a heuristic.",
+  "ideas": [
+    {
+      "id": "saladin-three-stories",
+      "rank": 1,
+      "working_title": "Saladin: Hero, Holy Warrior or Usurper? (1187)",
+      "title_chars": 46,
+      "pillar": "Rulers & Rivals",
+      "angle": "One man, three sets of chroniclers: Latin, Arab court, Mosul rival. Already scripted and narrated.",
+      "content_type": "long-form documentary (ready)",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Saladin crusades documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 919104.5,
+      "top_competitors": [
+        {
+          "views": 5435649,
+          "channel": "HistoryMarche",
+          "title": "Battle of Hattin, 1187 AD ⚔️ Saladin's Greatest Victory - معركة حطين",
+          "url": "https://www.youtube.com/watch?v=ndXuRoJd6hQ"
+        },
+        {
+          "views": 4768340,
+          "channel": "Kings and Generals",
+          "title": "Third Crusade 1189-1192: From Hattin to Jaffa DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=jCyCSgsFXKQ"
+        },
+        {
+          "views": 2336437,
+          "channel": "CJTReviews",
+          "title": "The Third Crusade: Saladin & Richard the Lionheart Documentary",
+          "url": "https://www.youtube.com/watch?v=CiYNdexDwYw"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=ndXuRoJd6hQ",
+        "https://www.youtube.com/watch?v=jCyCSgsFXKQ",
+        "https://www.youtube.com/watch?v=CiYNdexDwYw"
+      ],
+      "feasibility": "already scripted, narrated, captioned (.srt) and rendered; needs packaging and upload",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "merer-diary-great-pyramid",
+      "rank": 2,
+      "working_title": "The 4,500-Year-Old Diary of a Great Pyramid Worker",
+      "title_chars": 50,
+      "pillar": "Evidence That Survived",
+      "angle": "The Wadi al-Jarf papyri: an inspector named Merer logs stone shipments for Khufu's pyramid.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "diary of Merer papyrus great pyramid",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap: few relevant videos found",
+      "search_top10_median_views": 28.5,
+      "top_competitors": [
+        {
+          "views": 181338,
+          "channel": "Voices of the Past",
+          "title": "Diary Of A Pyramid Labourer // Oldest Papyrus Discovered 2550 BC \"Diary of Merer\" // Primary Source",
+          "url": "https://www.youtube.com/watch?v=UyQpxzbL_BM"
+        },
+        {
+          "views": 69880,
+          "channel": "Ancient Architects",
+          "title": "Does the Diary of Merer Reveal the Secrets of the Great Pyramid?",
+          "url": "https://www.youtube.com/watch?v=MHuMZlDMJXc"
+        },
+        {
+          "views": 66,
+          "channel": "Forgotten Stones",
+          "title": "How the Great Pyramid Was Built: What the Diary of Merer Really Records | Archaeological Mysteries",
+          "url": "https://www.youtube.com/watch?v=SdRk3zqWzJ4"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=UyQpxzbL_BM",
+        "https://www.youtube.com/watch?v=MHuMZlDMJXc",
+        "https://www.youtube.com/watch?v=SdRk3zqWzJ4"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "sneferu-failed-pyramids",
+      "rank": 3,
+      "working_title": "Sneferu: The Pharaoh Who Built 3 Pyramids to Get 1 Right",
+      "title_chars": 56,
+      "pillar": "Rise of the Pharaohs",
+      "angle": "Meidum collapse, the Bent Pyramid's angle change, the Red Pyramid. Engineering by trial and error.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Sneferu bent pyramid documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 202036.0,
+      "top_competitors": [
+        {
+          "views": 2807681,
+          "channel": "History for GRANITE",
+          "title": "1001 Mysteries of the Bent Pyramid",
+          "url": "https://www.youtube.com/watch?v=0lbuQuLHScY"
+        },
+        {
+          "views": 1961998,
+          "channel": "History for GRANITE",
+          "title": "Hidden Secrets of the Bent Pyramid Seen for the First Time",
+          "url": "https://www.youtube.com/watch?v=ajjnmD14JT4"
+        },
+        {
+          "views": 854297,
+          "channel": "History for GRANITE",
+          "title": "Revenge of the Bent Pyramid",
+          "url": "https://www.youtube.com/watch?v=GMgf11HOI_8"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=0lbuQuLHScY",
+        "https://www.youtube.com/watch?v=ajjnmD14JT4",
+        "https://www.youtube.com/watch?v=GMgf11HOI_8"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "djoser-imhotep-first-pyramid",
+      "rank": 4,
+      "working_title": "Imhotep: The Man Who Invented the Pyramid (2670 BC)",
+      "title_chars": 51,
+      "pillar": "Rise of the Pharaohs",
+      "angle": "Direct sequel to Narmer: from mud-brick mastaba to stacked stone. Imhotep the architect who became a god.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Imhotep Djoser step pyramid documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 86109.0,
+      "top_competitors": [
+        {
+          "views": 722370,
+          "channel": "Unearthed History - Archaeology Documentaries",
+          "title": "Can Egyptologists Uncover The Tomb Of The Step Pyramid’s Architect?",
+          "url": "https://www.youtube.com/watch?v=gZ8yISybpT8"
+        },
+        {
+          "views": 585383,
+          "channel": "National Geographic",
+          "title": "The Inventor of the First Pyramid | Lost Treasures of Egypt",
+          "url": "https://www.youtube.com/watch?v=brMc05lOIFg"
+        },
+        {
+          "views": 207867,
+          "channel": "HISTORY",
+          "title": "VENTURE INSIDE THE MYSTERIOUS STEP PYRAMID | Secrets of Ancient Egypt | History",
+          "url": "https://www.youtube.com/watch?v=D-jI_ZVT9kU"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=gZ8yISybpT8",
+        "https://www.youtube.com/watch?v=brMc05lOIFg",
+        "https://www.youtube.com/watch?v=D-jI_ZVT9kU"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "ea-nasir-complaint",
+      "rank": 5,
+      "working_title": "Ea-nasir: The Worst Merchant in History (1750 BC)",
+      "title_chars": 49,
+      "pillar": "Evidence That Survived",
+      "angle": "The world's oldest customer complaint tablet and what Ur's copper trade looked like.",
+      "content_type": "mid-length + 2 Shorts",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Ea-nasir complaint tablet",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 162438.0,
+      "top_competitors": [
+        {
+          "views": 1155454,
+          "channel": "TREY the Explainer",
+          "title": "Did Ea-nasir and Abraham ever meet?",
+          "url": "https://www.youtube.com/watch?v=mgiJAYS5Ye4"
+        },
+        {
+          "views": 1040062,
+          "channel": "Lexis",
+          "title": "Complaint to Ea-Nāṣir in Akkadian",
+          "url": "https://www.youtube.com/watch?v=s0ga7XCpncM"
+        },
+        {
+          "views": 837809,
+          "channel": "Lessons in Meme Culture",
+          "title": "EA NASIR SELLS BAD COPPER",
+          "url": "https://www.youtube.com/watch?v=J3bqSj2cdeU"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=mgiJAYS5Ye4",
+        "https://www.youtube.com/watch?v=s0ga7XCpncM",
+        "https://www.youtube.com/watch?v=J3bqSj2cdeU"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "tomb-robbery-trials",
+      "rank": 6,
+      "working_title": "The Tomb Robbery Trials of 1110 BC",
+      "title_chars": 34,
+      "pillar": "Evidence That Survived",
+      "angle": "Court papyri record thieves, bribed officials and a mayor feud in Thebes. A real ancient crime story.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "ancient Egypt tomb robbery trials papyrus",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap: few relevant videos found",
+      "search_top10_median_views": 9.0,
+      "top_competitors": [
+        {
+          "views": 93,
+          "channel": "DINORAURUS",
+          "title": "ANCIENT EGYPT'S TOMB ROBBERY TRIAL SCANDAL THAT NOBODY TALKS ABOUT",
+          "url": "https://www.youtube.com/watch?v=qC9A8JenvOE"
+        },
+        {
+          "views": 68,
+          "channel": "Slow History Docs",
+          "title": "Ancient Egypt’s Tomb Robbery Trials: The Men Who Robbed Pharaohs",
+          "url": "https://www.youtube.com/watch?v=SUcnb_x5pD8"
+        },
+        {
+          "views": 68,
+          "channel": "Anubis History",
+          "title": "They Robbed the Pharaohs' Tombs — Then Confessed | The Egyptian Tomb-Robbery Trials",
+          "url": "https://www.youtube.com/watch?v=g6eaMIG3JoU"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=qC9A8JenvOE",
+        "https://www.youtube.com/watch?v=SUcnb_x5pD8",
+        "https://www.youtube.com/watch?v=g6eaMIG3JoU"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "kushite-pharaohs-piye",
+      "rank": 7,
+      "working_title": "The Black Pharaohs: When Kush Conquered Egypt",
+      "title_chars": 45,
+      "pillar": "Lost Kingdoms",
+      "angle": "Piye marches north in 747 BC; Nubian kings rule Egypt as the 25th Dynasty.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Kushite pharaohs Piye documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap: few relevant videos found",
+      "search_top10_median_views": 215.0,
+      "top_competitors": [
+        {
+          "views": 253354,
+          "channel": "National Geographic",
+          "title": "How the Kushites Took Over Egypt | Flooded Tombs of the Nile",
+          "url": "https://www.youtube.com/watch?v=Msucso9PsJw"
+        },
+        {
+          "views": 1766,
+          "channel": "Unleash Facts",
+          "title": "Piye: The Kushite King Who Became Pharaoh | Documentary",
+          "url": "https://www.youtube.com/watch?v=Ix1vbM2FTVY"
+        },
+        {
+          "views": 1125,
+          "channel": "VLAD - Meditative History ",
+          "title": "The Black Pharaohs Egypt Tried to Erase: The Entire History of Kush",
+          "url": "https://www.youtube.com/watch?v=VR2otB_2678"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Msucso9PsJw",
+        "https://www.youtube.com/watch?v=Ix1vbM2FTVY",
+        "https://www.youtube.com/watch?v=VR2otB_2678"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "old-kingdom-collapse-drought",
+      "rank": 8,
+      "working_title": "2200 BC: The Drought That Broke the Pyramid Age",
+      "title_chars": 47,
+      "pillar": "Collapses & Turning Points",
+      "angle": "End of the Old Kingdom, Pepi II's long reign and the 4.2-kiloyear climate event; what the evidence can and cannot show.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "collapse of Egypt Old Kingdom 4.2 kiloyear drought",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap: few relevant videos found",
+      "search_top10_median_views": 120.0,
+      "top_competitors": [
+        {
+          "views": 36419,
+          "channel": "Sleepy Time Historian and Bobby Explains",
+          "title": "4,200 Years Ago EVERY Civilization on Earth Collapsed at Once - And Nobody Knows Why",
+          "url": "https://www.youtube.com/watch?v=Mk36lrZKbks"
+        },
+        {
+          "views": 11381,
+          "channel": "Paul Beckwith",
+          "title": "Details: How Severe Slowdown of AMOC 4,200 Years Ago (4.2ka Event) Caused Massive Societal Collapses",
+          "url": "https://www.youtube.com/watch?v=52iGymEXDqQ"
+        },
+        {
+          "views": 641,
+          "channel": "Kampus Hybernská",
+          "title": "Old Kingdom Collapse at 4.2 ka BP Reconsidered - Thursday July 3, 2025",
+          "url": "https://www.youtube.com/watch?v=fOPd2I3Ay3k"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Mk36lrZKbks",
+        "https://www.youtube.com/watch?v=52iGymEXDqQ",
+        "https://www.youtube.com/watch?v=fOPd2I3Ay3k"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "hatshepsut-erased",
+      "rank": 9,
+      "working_title": "Hatshepsut: The Pharaoh Someone Tried to Erase",
+      "title_chars": 46,
+      "pillar": "Rulers & Rivals",
+      "angle": "Who smashed her statues, when, and why it was probably not simple revenge.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Hatshepsut documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 771795.0,
+      "top_competitors": [
+        {
+          "views": 12294500,
+          "channel": "Timeline - World History Documentaries",
+          "title": "The Story Of Ancient Egypt's Mysterious Queens | Lost Queens | Timeline",
+          "url": "https://www.youtube.com/watch?v=E3aNbNxKS6s"
+        },
+        {
+          "views": 4894332,
+          "channel": "TED-Ed",
+          "title": "The pharaoh that wouldn't be forgotten - Kate Green",
+          "url": "https://www.youtube.com/watch?v=8bYRy_wZEJI"
+        },
+        {
+          "views": 1438625,
+          "channel": "Nat Geo en Español",
+          "title": "Faraona Egipcia que Cambió el Juego | Tesoros Perdidos | Nat Geo en Español",
+          "url": "https://www.youtube.com/watch?v=enSI7GgKuoI"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=E3aNbNxKS6s",
+        "https://www.youtube.com/watch?v=8bYRy_wZEJI",
+        "https://www.youtube.com/watch?v=enSI7GgKuoI"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "kadesh-both-sides-won",
+      "rank": 10,
+      "working_title": "Kadesh, 1274 BC: The Battle Both Sides Claimed They Won",
+      "title_chars": 55,
+      "pillar": "Collapses & Turning Points",
+      "angle": "Ramesses II's propaganda versus Hittite records, ending in the first surviving peace treaty.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "battle of Kadesh documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 429442.0,
+      "top_competitors": [
+        {
+          "views": 3269031,
+          "channel": "JoBlo Movie Clips",
+          "title": "EXODUS: GODS AND KINGS Clip - \"Battle of Kadesh\" (2014)",
+          "url": "https://www.youtube.com/watch?v=6_CfQQF1LAQ"
+        },
+        {
+          "views": 1250592,
+          "channel": "Kings and Generals",
+          "title": "Kadesh 1274 BC  - 2nd Oldest Battle in History DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=Ez9Q60EIxXc"
+        },
+        {
+          "views": 707701,
+          "channel": "Kings and Generals",
+          "title": "Battle of Kadesh 1274 BC (Egyptian - Hittite War) DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=9b_Ab9GGb6g"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=6_CfQQF1LAQ",
+        "https://www.youtube.com/watch?v=Ez9Q60EIxXc",
+        "https://www.youtube.com/watch?v=9b_Ab9GGb6g"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "sargon-of-akkad",
+      "rank": 11,
+      "working_title": "Sargon of Akkad: The Cupbearer Who Built the First Empire",
+      "title_chars": 57,
+      "pillar": "Rulers & Rivals",
+      "angle": "Legend versus inscriptions; how one king united Sumer.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Sargon of Akkad documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 511684.0,
+      "top_competitors": [
+        {
+          "views": 9527408,
+          "channel": "History Time",
+          "title": "The Entire History of the Akkadians // Ancient Mesopotamia Documentary",
+          "url": "https://www.youtube.com/watch?v=Q-mAWItV2q0"
+        },
+        {
+          "views": 930290,
+          "channel": "Kings and Generals",
+          "title": "Rise and Fall of the Akkadian Empire",
+          "url": "https://www.youtube.com/watch?v=evhDGp1KvPM"
+        },
+        {
+          "views": 710371,
+          "channel": "History with Cy",
+          "title": "The World's First Superpower: Sargon of Akkad and the Mighty Akkadian Empire - Bronze Age History",
+          "url": "https://www.youtube.com/watch?v=dfGDQfjADUE"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Q-mAWItV2q0",
+        "https://www.youtube.com/watch?v=evhDGp1KvPM",
+        "https://www.youtube.com/watch?v=dfGDQfjADUE"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "enheduanna-first-author",
+      "rank": 12,
+      "working_title": "Enheduanna: The First Named Author Was a Princess",
+      "title_chars": 49,
+      "pillar": "Rulers & Rivals",
+      "angle": "Sargon's daughter, high priestess at Ur, exiled and restored. Her hymns survive.",
+      "content_type": "mid-length documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Enheduanna first author",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 22515.0,
+      "top_competitors": [
+        {
+          "views": 937549,
+          "channel": "TED-Ed",
+          "title": "The princess exiled from ancient Mesopotamia - Soraya Field Fiorio",
+          "url": "https://www.youtube.com/watch?v=XhNw1BhV6sw"
+        },
+        {
+          "views": 85921,
+          "channel": "Altrusian Grace Media",
+          "title": "Poems Of Enheduanna - Ancient Sumerian Priestess And First Recorded Poet In History.",
+          "url": "https://www.youtube.com/watch?v=fLLXfzXMIEs"
+        },
+        {
+          "views": 66856,
+          "channel": "The Morgan Library & Museum",
+          "title": "Lecture: She Who Wrote: Enheduanna and Women of Mesopotamia ca. 3400-2000 BC",
+          "url": "https://www.youtube.com/watch?v=DlWewLEWbyM"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=XhNw1BhV6sw",
+        "https://www.youtube.com/watch?v=fLLXfzXMIEs",
+        "https://www.youtube.com/watch?v=DlWewLEWbyM"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "ashurbanipal-library",
+      "rank": 13,
+      "working_title": "The Library of Ashurbanipal: How Fire Saved 30,000 Tablets",
+      "title_chars": 58,
+      "pillar": "Evidence That Survived",
+      "angle": "The burning of Nineveh baked the clay library hard; rediscovery in 1849 and the Flood tablet.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Ashurbanipal library documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap with proof of interest: one strong video, little else",
+      "search_top10_median_views": 430.0,
+      "top_competitors": [
+        {
+          "views": 1058798,
+          "channel": "History Explained",
+          "title": "The Cruelest King of Assyria - Ashurbanipal - Ancient Mesopotamia",
+          "url": "https://www.youtube.com/watch?v=LOCm2G0R4PY"
+        },
+        {
+          "views": 224410,
+          "channel": "History with Cy",
+          "title": "The Fascinating Story behind the Library of Ashurbanipal at Nineveh (History of Ancient Assyria)",
+          "url": "https://www.youtube.com/watch?v=xfNCc5kPX5o"
+        },
+        {
+          "views": 102512,
+          "channel": "The British Institute for the Study of Iraq",
+          "title": "Dr Jon Taylor on Reading the Library of Ashurbanipal",
+          "url": "https://www.youtube.com/watch?v=IfCVMzm1rfc"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=LOCm2G0R4PY",
+        "https://www.youtube.com/watch?v=xfNCc5kPX5o",
+        "https://www.youtube.com/watch?v=IfCVMzm1rfc"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "fall-of-nineveh-612",
+      "rank": 14,
+      "working_title": "612 BC: The Fall of Nineveh and the End of Assyria",
+      "title_chars": 50,
+      "pillar": "Collapses & Turning Points",
+      "angle": "How the ancient world's most feared empire collapsed in 15 years.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "fall of Nineveh 612 BC",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap: few relevant videos found",
+      "search_top10_median_views": 955.5,
+      "top_competitors": [
+        {
+          "views": 67443,
+          "channel": "GREAT HISTORY EN",
+          "title": "A Forgotten Battle that Ended Assyria the First Empire of Evil | Battle of Nineveh 612 BC FULL",
+          "url": "https://www.youtube.com/watch?v=7TrdFdv8FC0"
+        },
+        {
+          "views": 13756,
+          "channel": "HISTORY_DUDE",
+          "title": "History of Battle - The Fall of Nineveh (612 BCE)",
+          "url": "https://www.youtube.com/watch?v=3q1PNC7lkgc"
+        },
+        {
+          "views": 9927,
+          "channel": "History and Mythology",
+          "title": "Fall of the Assyrian Empire: How Nineveh Burned (612 BC)",
+          "url": "https://www.youtube.com/watch?v=hkClxFkD9aE"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=7TrdFdv8FC0",
+        "https://www.youtube.com/watch?v=3q1PNC7lkgc",
+        "https://www.youtube.com/watch?v=hkClxFkD9aE"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "mitanni-forgotten-superpower",
+      "rank": 15,
+      "working_title": "Mitanni: The Superpower History Forgot",
+      "title_chars": 38,
+      "pillar": "Lost Kingdoms",
+      "angle": "Horse-chariot kingdom that married into Egypt's royal family, then vanished; capital still not found.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Mitanni empire documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 69949.0,
+      "top_competitors": [
+        {
+          "views": 398885,
+          "channel": "Epimetheus",
+          "title": "The Mitanni…The Greatest Ancient Empire you have never heard of",
+          "url": "https://www.youtube.com/watch?v=Cj95jF7Rpvc"
+        },
+        {
+          "views": 117231,
+          "channel": "Project SHIVOHAM",
+          "title": "MITANNI - A Vedic Civilization of SYRIA & IRAQ",
+          "url": "https://www.youtube.com/watch?v=TA11riXVSe4"
+        },
+        {
+          "views": 98115,
+          "channel": "Study of Antiquity and the Middle Ages",
+          "title": "The Kingdom of the Mitanni ~ A Bronze Age Empire",
+          "url": "https://www.youtube.com/watch?v=pkLgipK7ypA"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=Cj95jF7Rpvc",
+        "https://www.youtube.com/watch?v=TA11riXVSe4",
+        "https://www.youtube.com/watch?v=pkLgipK7ypA"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "amarna-letters-diplomacy",
+      "rank": 16,
+      "working_title": "The Amarna Letters: Kings Complaining to Pharaoh",
+      "title_chars": 48,
+      "pillar": "Evidence That Survived",
+      "angle": "382 tablets of royal gossip, gold demands and vassal panic, read like a group chat of the Bronze Age.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Amarna letters documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 56322.5,
+      "top_competitors": [
+        {
+          "views": 1414440,
+          "channel": "Expedition Bible",
+          "title": "#1 Evidence for Israel's Conquest of the Promised Land...other than the Bible!",
+          "url": "https://www.youtube.com/watch?v=mLxE3JmHV2U"
+        },
+        {
+          "views": 1244049,
+          "channel": "The British Museum",
+          "title": "Reading the Pharaoh's private mail with Irving Finkel | The Amarna Letters  | Curator's Corner Ep100",
+          "url": "https://www.youtube.com/watch?v=3MZq_ZQDhJA"
+        },
+        {
+          "views": 114734,
+          "channel": "Associates for Biblical Research",
+          "title": "The Ancient Egyptian Amarna Letters and the Exodus | Digging for Truth Episodes 251/252",
+          "url": "https://www.youtube.com/watch?v=YTUxc2XF9Po"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=mLxE3JmHV2U",
+        "https://www.youtube.com/watch?v=3MZq_ZQDhJA",
+        "https://www.youtube.com/watch?v=YTUxc2XF9Po"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "akhenaten-abolished-gods",
+      "rank": 17,
+      "working_title": "Akhenaten: The Pharaoh Who Abolished Egypt's Gods",
+      "title_chars": 49,
+      "pillar": "Rulers & Rivals",
+      "angle": "A city built in five years and abandoned soon after; why the experiment failed.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Akhenaten documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 458718.5,
+      "top_competitors": [
+        {
+          "views": 1298992,
+          "channel": "Extra History",
+          "title": "Akhenaten - A Pharaoh Obsessed - Extra History",
+          "url": "https://www.youtube.com/watch?v=wKSqgLQNIeQ"
+        },
+        {
+          "views": 1150846,
+          "channel": "ReligionForBreakfast",
+          "title": "Akhenaten: The First Monotheist? | Atenism",
+          "url": "https://www.youtube.com/watch?v=eEfGI-8QRgc"
+        },
+        {
+          "views": 673956,
+          "channel": "The People Profiles",
+          "title": "Akhenaten - The Fanatical Pharaoh Documentary",
+          "url": "https://www.youtube.com/watch?v=DgQhsYAWDjQ"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=wKSqgLQNIeQ",
+        "https://www.youtube.com/watch?v=eEfGI-8QRgc",
+        "https://www.youtube.com/watch?v=DgQhsYAWDjQ"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "hyksos-rule-egypt",
+      "rank": 18,
+      "working_title": "The Hyksos: The Foreigners Who Ruled Egypt",
+      "title_chars": 42,
+      "pillar": "Lost Kingdoms",
+      "angle": "Who they really were (Avaris DNA and strontium studies), and how Ahmose expelled them.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Hyksos documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 46369.0,
+      "top_competitors": [
+        {
+          "views": 294561,
+          "channel": "Bruce Gore",
+          "title": "7. Joseph and the Hyksos Pharaohs",
+          "url": "https://www.youtube.com/watch?v=0vKRa6BNOdc"
+        },
+        {
+          "views": 233168,
+          "channel": "Study of Antiquity and the Middle Ages",
+          "title": "Origins of the Hyksos | DNA | Ancient Egypt",
+          "url": "https://www.youtube.com/watch?v=wMJDcK5gHIw"
+        },
+        {
+          "views": 98121,
+          "channel": "History with Cy",
+          "title": "Ancient Egypt Dynasty by Dynasty - Dynasties XV & XVI - The Arrival of the Hyksos",
+          "url": "https://www.youtube.com/watch?v=9K-ionaiu1s"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=0vKRa6BNOdc",
+        "https://www.youtube.com/watch?v=wMJDcK5gHIw",
+        "https://www.youtube.com/watch?v=9K-ionaiu1s"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "sea-peoples-1177",
+      "rank": 19,
+      "working_title": "1177 BC: Who Were the Sea Peoples?",
+      "title_chars": 34,
+      "pillar": "Collapses & Turning Points",
+      "angle": "The Medinet Habu reliefs, Ugarit's last letters and the systems-collapse view.",
+      "content_type": "flagship long-form (30+ min)",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "who were the sea peoples",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 367268.0,
+      "top_competitors": [
+        {
+          "views": 24248674,
+          "channel": "History Time",
+          "title": "The Sea Peoples & The Late Bronze Age Collapse // Ancient History Documentary (1200-1150 BC)",
+          "url": "https://www.youtube.com/watch?v=xl9RaHE9ZpI"
+        },
+        {
+          "views": 2426357,
+          "channel": "ReligionForBreakfast",
+          "title": "Who were the Sea Peoples? | The Bronze Age Collapse",
+          "url": "https://www.youtube.com/watch?v=q9jqwLYeVtk"
+        },
+        {
+          "views": 919423,
+          "channel": "Kings and Generals",
+          "title": "Who Were The Sea Peoples? - Kings and Generals Bronze Age DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=8OPJ3OhQNvc"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=xl9RaHE9ZpI",
+        "https://www.youtube.com/watch?v=q9jqwLYeVtk",
+        "https://www.youtube.com/watch?v=8OPJ3OhQNvc"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "troy-wilusa-hittite-letters",
+      "rank": 20,
+      "working_title": "Was Troy Real? The Hittite Letters About 'Wilusa'",
+      "title_chars": 49,
+      "pillar": "Evidence That Survived",
+      "angle": "Hittite archive texts, Alaksandu of Wilusa, and what Hisarlik shows.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "was Troy real Wilusa",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 117317.5,
+      "top_competitors": [
+        {
+          "views": 2231043,
+          "channel": "Kings and Generals",
+          "title": "Did the Trojan War Really Happen?",
+          "url": "https://www.youtube.com/watch?v=12eHJL2yRtk"
+        },
+        {
+          "views": 466469,
+          "channel": "Lantern Jack",
+          "title": "A Hittite Version of the Trojan War?!",
+          "url": "https://www.youtube.com/watch?v=_Ao2sps9bR4"
+        },
+        {
+          "views": 446189,
+          "channel": "History Time",
+          "title": "The Real Trojan War - Archaeology & History Behind Homer's Iliad Revealed",
+          "url": "https://www.youtube.com/watch?v=GbZ3eYt4liU"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=12eHJL2yRtk",
+        "https://www.youtube.com/watch?v=_Ao2sps9bR4",
+        "https://www.youtube.com/watch?v=GbZ3eYt4liU"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "hittites-rediscovered",
+      "rank": 21,
+      "working_title": "The Hittites: The Empire Rediscovered in 1906",
+      "title_chars": 45,
+      "pillar": "Lost Kingdoms",
+      "angle": "An empire known only from the Bible until Hattusa's archive was dug up and read.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Hittite empire documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 294886.5,
+      "top_competitors": [
+        {
+          "views": 22349648,
+          "channel": "Fall of Civilizations",
+          "title": "13. The Assyrians - Empire of Iron",
+          "url": "https://www.youtube.com/watch?v=jpAphcaVJIs"
+        },
+        {
+          "views": 2208417,
+          "channel": "History Time",
+          "title": "The Entire History Of The Hittites / Ancient History Documentary",
+          "url": "https://www.youtube.com/watch?v=OusqE7gTUOI"
+        },
+        {
+          "views": 1215912,
+          "channel": "Tolga Örnek",
+          "title": "The Hittites I Docu-Drama",
+          "url": "https://www.youtube.com/watch?v=_9S40sXeJ2k"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=jpAphcaVJIs",
+        "https://www.youtube.com/watch?v=OusqE7gTUOI",
+        "https://www.youtube.com/watch?v=_9S40sXeJ2k"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "gilgamesh-real-king",
+      "rank": 22,
+      "working_title": "Was Gilgamesh a Real King?",
+      "title_chars": 26,
+      "pillar": "Rulers & Rivals",
+      "angle": "Sumerian King List, the walls of Uruk, and how a ruler became a legend.",
+      "content_type": "mid-length documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "was Gilgamesh a real king",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 566358.0,
+      "top_competitors": [
+        {
+          "views": 15528324,
+          "channel": "Peter Pringle",
+          "title": "The Epic Of Gilgamesh In Sumerian",
+          "url": "https://www.youtube.com/watch?v=QUcTsFe1PVs"
+        },
+        {
+          "views": 4443234,
+          "channel": "TED-Ed",
+          "title": "The epic of Gilgamesh, the king who tried to conquer death - Soraya Field Fiorio",
+          "url": "https://www.youtube.com/watch?v=BV9t3Cp18Rc"
+        },
+        {
+          "views": 3908716,
+          "channel": "See U in History / Mythology",
+          "title": "The Epic of Gilgamesh - Sumerian Mythology",
+          "url": "https://www.youtube.com/watch?v=b5BHNqu54X8"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=QUcTsFe1PVs",
+        "https://www.youtube.com/watch?v=BV9t3Cp18Rc",
+        "https://www.youtube.com/watch?v=b5BHNqu54X8"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "hammurabi-daily-life",
+      "rank": 23,
+      "working_title": "What Hammurabi's Laws Reveal About Daily Life in Babylon",
+      "title_chars": 56,
+      "pillar": "Evidence That Survived",
+      "angle": "Use the laws as a window on surgeons, builders, tavern-keepers and divorce.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Hammurabi code explained",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 271363.0,
+      "top_competitors": [
+        {
+          "views": 603340,
+          "channel": "NBC News Learn",
+          "title": "The Code of Hammurabi",
+          "url": "https://www.youtube.com/watch?v=QEko2CMykuk"
+        },
+        {
+          "views": 565395,
+          "channel": "The Federalist Society",
+          "title": "The Code of Hammurabi & the Rule of Law: Why Written Law Matters [No. 86]",
+          "url": "https://www.youtube.com/watch?v=_rC5V5vEprs"
+        },
+        {
+          "views": 517667,
+          "channel": "History Explained",
+          "title": "The First Emperor of Babylon - Hammurabi - Ancient Mesopotamia",
+          "url": "https://www.youtube.com/watch?v=jPn-Lxuilw4"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=QEko2CMykuk",
+        "https://www.youtube.com/watch?v=_rC5V5vEprs",
+        "https://www.youtube.com/watch?v=jPn-Lxuilw4"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "elam-forgotten-rival",
+      "rank": 24,
+      "working_title": "Elam: Mesopotamia's Forgotten Rival",
+      "title_chars": 35,
+      "pillar": "Lost Kingdoms",
+      "angle": "The kingdom that stole the Hammurabi stele and was wiped out by Ashurbanipal.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Elam civilization documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 431760.0,
+      "top_competitors": [
+        {
+          "views": 22349648,
+          "channel": "Fall of Civilizations",
+          "title": "13. The Assyrians - Empire of Iron",
+          "url": "https://www.youtube.com/watch?v=jpAphcaVJIs"
+        },
+        {
+          "views": 3322902,
+          "channel": "VLAD - Meditative History  and Vlad — Medieval History",
+          "title": "The Entire History of Iran in 20 Minutes",
+          "url": "https://www.youtube.com/watch?v=vIO1krG2-tE"
+        },
+        {
+          "views": 2128421,
+          "channel": "Kings and Generals",
+          "title": "Rise of Sumer: Cradle of Civilization DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=MHpmLrWBjnM"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=jpAphcaVJIs",
+        "https://www.youtube.com/watch?v=vIO1krG2-tE",
+        "https://www.youtube.com/watch?v=MHpmLrWBjnM"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "minoans-thera-eruption",
+      "rank": 25,
+      "working_title": "Did a Volcano End the Minoans?",
+      "title_chars": 30,
+      "pillar": "Collapses & Turning Points",
+      "angle": "Thera's eruption, the tsunami debate and the Mycenaean takeover.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Minoan civilization Thera eruption",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 97277.5,
+      "top_competitors": [
+        {
+          "views": 3353461,
+          "channel": "Odyssey - Ancient History Documentaries",
+          "title": "The Ancient Minoans: The First Civilization In Western Europe | Island Of Minotaur | Odyssey",
+          "url": "https://www.youtube.com/watch?v=ysnzl5fdtMI"
+        },
+        {
+          "views": 401920,
+          "channel": "JG Online",
+          "title": "Santorini 1614 BC",
+          "url": "https://www.youtube.com/watch?v=FMDpfSvam2c"
+        },
+        {
+          "views": 147685,
+          "channel": "Get.factual",
+          "title": "Santorini: The Volcano That Shook the Ancient World | Full Documentary",
+          "url": "https://www.youtube.com/watch?v=D4UrW4VDifE"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=ysnzl5fdtMI",
+        "https://www.youtube.com/watch?v=FMDpfSvam2c",
+        "https://www.youtube.com/watch?v=D4UrW4VDifE"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "cyrus-cylinder-propaganda",
+      "rank": 26,
+      "working_title": "Cyrus the Great: Liberator or Master of Propaganda?",
+      "title_chars": 51,
+      "pillar": "Rulers & Rivals",
+      "angle": "The Cyrus Cylinder versus what Babylon's own chronicles say.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Cyrus the Great documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "crowded: proven demand, big channels present",
+      "search_top10_median_views": 569727.5,
+      "top_competitors": [
+        {
+          "views": 2120506,
+          "channel": "Echoes of History",
+          "title": "5000 Years History of Iran in 18 Minutes | From Cyrus the Great to Ali Khamenei |",
+          "url": "https://www.youtube.com/watch?v=_cc_sdKBh14"
+        },
+        {
+          "views": 1835581,
+          "channel": "Kings and Generals",
+          "title": "Cyrus the Great - Rise of the Achaemenid Empire DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=ZoH2UQZBaPY"
+        },
+        {
+          "views": 1520953,
+          "channel": "Beginning To Now",
+          "title": "The ENTIRE History of The Persian Empire | Documentary",
+          "url": "https://www.youtube.com/watch?v=5EtbBU0beus"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=_cc_sdKBh14",
+        "https://www.youtube.com/watch?v=ZoH2UQZBaPY",
+        "https://www.youtube.com/watch?v=5EtbBU0beus"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "nebuchadnezzar-babylon",
+      "rank": 27,
+      "working_title": "Nebuchadnezzar II: The King Who Rebuilt Babylon",
+      "title_chars": 47,
+      "pillar": "Rulers & Rivals",
+      "angle": "Ishtar Gate, the Hanging Gardens question, and the siege of Jerusalem from Babylon's side.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Nebuchadnezzar II Babylon documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 109190.0,
+      "top_competitors": [
+        {
+          "views": 2099578,
+          "channel": "HISTORY",
+          "title": "Ancient Aliens: Nebuchadnezzar Opens Star Gate (Season 10) | History",
+          "url": "https://www.youtube.com/watch?v=ecSoMao17B0"
+        },
+        {
+          "views": 1733205,
+          "channel": "History Explained",
+          "title": "The Greatest King of Babylon - Nebuchadnezzar II - Ancient Mesopotamia",
+          "url": "https://www.youtube.com/watch?v=WX4sTXOKRcY"
+        },
+        {
+          "views": 824547,
+          "channel": "Biographics",
+          "title": "Nebuchadnezzar II: The Master of Babylon",
+          "url": "https://www.youtube.com/watch?v=86KgqdZK5Jc"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=ecSoMao17B0",
+        "https://www.youtube.com/watch?v=WX4sTXOKRcY",
+        "https://www.youtube.com/watch?v=86KgqdZK5Jc"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "aksum-african-empire",
+      "rank": 28,
+      "working_title": "Aksum: The African Empire That Minted Its Own Gold",
+      "title_chars": 50,
+      "pillar": "Lost Kingdoms",
+      "angle": "Obelisks, Red Sea trade and one of the first states to adopt Christianity.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Kingdom of Aksum documentary",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 99797.0,
+      "top_competitors": [
+        {
+          "views": 1896268,
+          "channel": "BBC News Africa",
+          "title": "The Rise Of Aksum - History Of Africa With Zeinab Badawi [Episode 5]",
+          "url": "https://www.youtube.com/watch?v=A4OSEpexs_Q"
+        },
+        {
+          "views": 1342062,
+          "channel": "BBC News Africa",
+          "title": "Kings and Emirs - History Of Africa with Zeinab Badawi [Episode 6]",
+          "url": "https://www.youtube.com/watch?v=vCyQgTJ6WgA"
+        },
+        {
+          "views": 430101,
+          "channel": "The History Guy: History Deserves to Be Remembered",
+          "title": "Aksum: A Forgotten Empire",
+          "url": "https://www.youtube.com/watch?v=TKAd9IaMDIg"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=A4OSEpexs_Q",
+        "https://www.youtube.com/watch?v=vCyQgTJ6WgA",
+        "https://www.youtube.com/watch?v=TKAd9IaMDIg"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "pyramid-workers-town",
+      "rank": 29,
+      "working_title": "Who Really Built the Pyramids? The Lost City of Workers",
+      "title_chars": 55,
+      "pillar": "Rise of the Pharaohs",
+      "angle": "Heit el-Ghurab bakeries, workers' tombs, medical care: not slaves.",
+      "content_type": "long-form documentary",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "who built the pyramids workers village giza",
+      "observed_on": "2026-12-05",
+      "competition_read": "gap with proof of interest: one strong video, little else",
+      "search_top10_median_views": 74.0,
+      "top_competitors": [
+        {
+          "views": 3916690,
+          "channel": "Peekaboo Kidz",
+          "title": "How The Great Pyramid of Giza Was Built | Mysteries Uncovered | The Dr. Binocs Show | Peekaboo Kidz",
+          "url": "https://www.youtube.com/watch?v=qOlnIF6z2mA"
+        },
+        {
+          "views": 658,
+          "channel": "Ancient Egypt Alive",
+          "title": "This Hidden Village Reveals the Truth About the Pyramid Builders",
+          "url": "https://www.youtube.com/watch?v=NcPQul6hUAA"
+        },
+        {
+          "views": 247,
+          "channel": "Buried Secrets",
+          "title": "How the Great Pyramid of Giza Was Really Built: What the Workers' Town, Papyri and Quarries Show",
+          "url": "https://www.youtube.com/watch?v=X_zumIdE9BU"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=qOlnIF6z2mA",
+        "https://www.youtube.com/watch?v=NcPQul6hUAA",
+        "https://www.youtube.com/watch?v=X_zumIdE9BU"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    },
+    {
+      "id": "narmer-palette-short",
+      "rank": 30,
+      "working_title": "The Narmer Palette in 60 Seconds",
+      "title_chars": 32,
+      "pillar": "Evidence That Survived",
+      "angle": "Cut-down of the existing Narmer episode, linking back to it.",
+      "content_type": "Short (from existing video)",
+      "evidence_status": "observed: YouTube search snapshot (visible views of top-10 results); demand not measured",
+      "search_query": "Narmer palette explained",
+      "observed_on": "2026-12-05",
+      "competition_read": "moderate competition",
+      "search_top10_median_views": 9242.0,
+      "top_competitors": [
+        {
+          "views": 923780,
+          "channel": "History Explained",
+          "title": "The First Pharaoh - Narmer - Ancient Egypt",
+          "url": "https://www.youtube.com/watch?v=e_ByLv949-8"
+        },
+        {
+          "views": 171996,
+          "channel": "The Pharaoh Nerd",
+          "title": "THE FIRST PHARAOH - Narmer (Part 1)",
+          "url": "https://www.youtube.com/watch?v=X9HBAfFRkm4"
+        },
+        {
+          "views": 22987,
+          "channel": "EgyptologyLessons",
+          "title": "The Narmer Palette Described",
+          "url": "https://www.youtube.com/watch?v=V8HuqPRXWPA"
+        }
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=e_ByLv949-8",
+        "https://www.youtube.com/watch?v=X9HBAfFRkm4",
+        "https://www.youtube.com/watch?v=V8HuqPRXWPA"
+      ],
+      "feasibility": "fits existing tales-of-history-producer pipeline (script, Kokoro VO, code-drawn visuals)",
+      "priority_rationale": "",
+      "open_questions": [],
+      "selected": true,
+      "selection_basis": "delegated: user asked the assistant to 'give me first 30 topics to start with'"
+    }
+  ]
+}

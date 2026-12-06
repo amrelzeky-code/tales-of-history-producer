@@ -1,5 +1,5 @@
 """Image toolkit: float32 RGB in [0,1], numpy + OpenCV."""
-import math, random
+import math, random, os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
@@ -8,6 +8,8 @@ FONTS = "/usr/share/fonts/truetype/google-fonts/ofl"
 CARDO_B = f"{FONTS}/cardo/Cardo-Bold.ttf"
 CARDO = f"{FONTS}/cardo/Cardo-Regular.ttf"
 MONT = f"{FONTS}/montserrat/Montserrat[wght].ttf"
+if not os.path.exists(CARDO_B):  # Windows fallbacks (no Cardo/Montserrat installed)
+    CARDO_B, CARDO, MONT = "C:/Windows/Fonts/palab.ttf", "C:/Windows/Fonts/pala.ttf", "C:/Windows/Fonts/bahnschrift.ttf"
 
 
 def ease(x):

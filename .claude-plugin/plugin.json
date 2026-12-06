@@ -1,9 +1,19 @@
 {
   "name": "tales-of-history-producer",
-  "version": "0.1.0",
-  "description": "Produce faceless history documentaries for YouTube from a title and length: researched script, Kokoro voice kit, code-drawn motion-graphics video with music and SFX, captions, 5 vertical Shorts, thumbnail prompt and metadata.",
-  "author": { "name": "amrelzeky-code" },
+  "version": "0.2.0",
+  "description": "Produce faceless history documentaries for YouTube from a title and length: researched script, Kokoro voice kit, code-drawn motion-graphics video with music and SFX, captions, 5 vertical Shorts, ready-made thumbnail and metadata. Includes the Tales of History channel-manager agent.",
+  "author": {
+    "name": "amrelzeky-code"
+  },
   "repository": "https://github.com/amrelzeky-code/tales-of-history-producer",
   "license": "MIT",
-  "keywords": ["youtube", "documentary", "history", "video", "kokoro", "shorts", "faceless"]
+  "keywords": [
+    "youtube",
+    "documentary",
+    "history",
+    "video",
+    "kokoro",
+    "shorts",
+    "faceless"
+  ]
 }
